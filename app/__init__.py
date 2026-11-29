@@ -1,0 +1,1 @@
+"""FastAPI projects service."""
